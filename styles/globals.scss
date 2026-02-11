@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Design Tokens */
+@theme {
+  --color-primary: #2563eb;
+  --color-secondary: #1e293b;
+  --color-bg: #f1f5f9;
+  --color-card: #ffffff;
+  --color-muted: #64748b;
+  --color-text: #0f172a;
+
+  --radius-default: 12px;
+  --shadow-default: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Base styles */
+body {
+  background: var(--color-bg);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
